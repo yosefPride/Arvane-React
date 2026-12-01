@@ -32,7 +32,7 @@ export default function GiftCards() {
 
   return (
     <>
-      <Hero title="Gift Cards" subtitle="Share the gift of great coffee and food" image={heroImage} />
+      {/* <Hero title="Gift Cards" subtitle="Share the gift of great coffee and food" image={heroImage} /> */}
 
       <Section>
         <div className={styles.builder}>
