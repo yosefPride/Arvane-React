@@ -10,7 +10,7 @@ const BENEFIT_ICONS = ["fa-solid fa-star", "fa-solid fa-cake-candles", "fa-solid
 export default function Memberships() {
   return (
     <>
-      <Hero title="Memberships" subtitle="Become part of the Arvane family" image={heroImage} />
+      {/* <Hero title="Memberships" subtitle="Become part of the Arvane family" image={heroImage} /> */}
 
       <Section>
         <SectionHeading
